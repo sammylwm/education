@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "fd28d54d7f40f938",
+        "id": "a32a3de4c9daeacf",
         "type": "tabs",
         "children": [
           {
-            "id": "d21493825255cd2f",
+            "id": "f708f8639d6cc7a5",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Граф"
+              "type": "markdown",
+              "state": {
+                "file": "фоэ/7 лекция.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "7 лекция"
             }
           }
         ]
@@ -159,7 +163,7 @@
               "type": "agent-client-chat-view",
               "state": {},
               "icon": "bot-message-square",
-              "title": "New session"
+              "title": "фоэ. Сделай конспект 3 лекций. в том же файле н..."
             }
           },
           {
@@ -197,8 +201,13 @@
       "agent-client:Open agent client": false
     }
   },
-  "active": "d21493825255cd2f",
+  "active": "ce435ff3b510c7f6",
   "lastOpenFiles": [
+    "фоэ/5 лекция.md",
+    "фоэ/7 лекция.md",
+    "фоэ/6 лекция.md",
+    "фоэ/4 лекция.md",
+    "фоэ/3 лекция.md",
     "линал/практика 8/теория.md",
     "линал/практика 8/теория.rnote",
     "линал/практика 8/работа.rnote",

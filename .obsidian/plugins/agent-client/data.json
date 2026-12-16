@@ -161,6 +161,14 @@
   },
   "savedSessions": [
     {
+      "sessionId": "01a27f13-1925-79b1-9566-f5996db2a467",
+      "agentId": "codex-acp",
+      "cwd": "/home/sammy/education",
+      "title": "фоэ. Сделай конспект 3 лекций. в том же файле н...",
+      "createdAt": "2026-12-16T13:39:56.365Z",
+      "updatedAt": "2026-12-16T13:48:23.126Z"
+    },
+    {
       "sessionId": "01a27eab-89a5-7ee1-9da5-cb5f9be117a1",
       "agentId": "codex-acp",
       "cwd": "/home/sammy/education",

@@ -5,7 +5,8 @@
   "baseFontSize": 19,
   "baseFontSizeAction": true,
   "enabledCssSnippets": [
-    "matugen"
+    "matugen",
+    "rnote"
   ],
   "showRibbon": true,
   "showViewHeader": true

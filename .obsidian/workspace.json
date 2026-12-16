@@ -11,10 +11,10 @@
             "id": "d21493825255cd2f",
             "type": "leaf",
             "state": {
-              "type": "empty",
+              "type": "graph",
               "state": {},
-              "icon": "lucide-file",
-              "title": "Новая вкладка"
+              "icon": "lucide-git-fork",
+              "title": "Граф"
             }
           }
         ]
@@ -159,16 +159,25 @@
               "type": "agent-client-chat-view",
               "state": {},
               "icon": "bot-message-square",
-              "title": "как сделать чтобы все файлы отображались. и мож..."
+              "title": "New session"
+            }
+          },
+          {
+            "id": "ce435ff3b510c7f6",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 591.5390625,
-    "collapsed": true
+    "width": 591.5390625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -188,7 +197,7 @@
       "agent-client:Open agent client": false
     }
   },
-  "active": "9602c0a270b9a532",
+  "active": "d21493825255cd2f",
   "lastOpenFiles": [
     "линал/практика 8/теория.md",
     "линал/практика 8/теория.rnote",

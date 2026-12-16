@@ -1,0 +1,3 @@
+/home/sammy/Documents/Mospolytech/timp/05/self_app/build/CMakeFiles/SelfApp.dir
+/home/sammy/Documents/Mospolytech/timp/05/self_app/build/CMakeFiles/edit_cache.dir
+/home/sammy/Documents/Mospolytech/timp/05/self_app/build/CMakeFiles/rebuild_cache.dir

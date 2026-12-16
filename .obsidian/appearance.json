@@ -1,0 +1,12 @@
+{
+  "cssTheme": "AnuPpuccin",
+  "theme": "obsidian",
+  "nativeMenus": false,
+  "baseFontSize": 19,
+  "baseFontSizeAction": true,
+  "enabledCssSnippets": [
+    "matugen"
+  ],
+  "showRibbon": true,
+  "showViewHeader": true
+}

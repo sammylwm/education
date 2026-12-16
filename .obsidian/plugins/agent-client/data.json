@@ -1,0 +1,237 @@
+{
+  "presetAgents": {
+    "claude-code-acp": {
+      "id": "claude-code-acp",
+      "displayName": "Claude Code",
+      "apiKeySecretId": "",
+      "command": "claude-agent-acp",
+      "args": [],
+      "env": [],
+      "enabled": false
+    },
+    "codex-acp": {
+      "id": "codex-acp",
+      "displayName": "Codex",
+      "apiKeySecretId": "",
+      "command": "/usr/bin/codex-acp",
+      "args": [],
+      "env": [
+        {
+          "key": "CODEX_PATH",
+          "value": "/home/sammy/.local/bin/codex"
+        }
+      ],
+      "enabled": true
+    },
+    "gemini-cli": {
+      "id": "gemini-cli",
+      "displayName": "Gemini CLI",
+      "apiKeySecretId": "",
+      "command": "gemini",
+      "args": [
+        "--experimental-acp"
+      ],
+      "env": [],
+      "enabled": true
+    },
+    "mistral-vibe": {
+      "id": "mistral-vibe",
+      "displayName": "Mistral Vibe",
+      "apiKeySecretId": "",
+      "command": "vibe-acp",
+      "args": [],
+      "env": [],
+      "enabled": true
+    },
+    "opencode": {
+      "id": "opencode",
+      "displayName": "OpenCode",
+      "apiKeySecretId": "",
+      "command": "opencode",
+      "args": [
+        "acp"
+      ],
+      "env": [],
+      "enabled": true
+    },
+    "kiro-cli": {
+      "id": "kiro-cli",
+      "displayName": "Kiro",
+      "apiKeySecretId": "",
+      "command": "kiro-cli",
+      "args": [
+        "acp"
+      ],
+      "env": [],
+      "enabled": true
+    },
+    "hermes-agent": {
+      "id": "hermes-agent",
+      "displayName": "Hermes Agent",
+      "apiKeySecretId": "",
+      "command": "hermes",
+      "args": [
+        "acp"
+      ],
+      "env": [],
+      "enabled": true
+    },
+    "pi-acp": {
+      "id": "pi-acp",
+      "displayName": "Pi",
+      "apiKeySecretId": "",
+      "command": "pi-acp",
+      "args": [],
+      "env": [],
+      "enabled": true
+    },
+    "grok-build": {
+      "id": "grok-build",
+      "displayName": "Grok Build",
+      "apiKeySecretId": "",
+      "command": "grok",
+      "args": [
+        "agent",
+        "stdio"
+      ],
+      "env": [],
+      "enabled": true
+    },
+    "bob-acp": {
+      "id": "bob-acp",
+      "displayName": "IBM Bob",
+      "apiKeySecretId": "",
+      "command": "bob",
+      "args": [
+        "acp"
+      ],
+      "env": [],
+      "enabled": true
+    },
+    "antigravity-cli": {
+      "id": "antigravity-cli",
+      "displayName": "Antigravity CLI",
+      "apiKeySecretId": "",
+      "command": "agy",
+      "args": [
+        "acp"
+      ],
+      "env": [],
+      "enabled": true
+    }
+  },
+  "customAgents": [],
+  "defaultAgentId": "codex-acp",
+  "autoAllowPermissions": false,
+  "autoMentionActiveNote": true,
+  "expandWikilinkContext": true,
+  "enableSystemNotifications": true,
+  "promptInjection": {
+    "enabled": true,
+    "latex": true,
+    "wikiLinks": true,
+    "tables": true
+  },
+  "debugMode": false,
+  "nodePath": "",
+  "exportSettings": {
+    "defaultFolder": "Agent Client",
+    "filenameTemplate": "agent_client_{date}_{time}",
+    "autoExportOnNewChat": false,
+    "autoExportOnCloseChat": false,
+    "openFileAfterExport": true,
+    "includeImages": true,
+    "imageLocation": "obsidian",
+    "imageCustomFolder": "Agent Client",
+    "includeAudios": true,
+    "audioLocation": "obsidian",
+    "audioCustomFolder": "Agent Client",
+    "frontmatterTag": "agent-client"
+  },
+  "windowsWslMode": false,
+  "sendMessageShortcut": "enter",
+  "chatViewLocation": "right-tab",
+  "displaySettings": {
+    "autoCollapseDiffs": false,
+    "diffCollapseThreshold": 10,
+    "maxNoteLength": 10000,
+    "maxSelectionLength": 10000,
+    "showEmojis": true,
+    "fontSize": null
+  },
+  "savedSessions": [
+    {
+      "sessionId": "01a27eab-89a5-7ee1-9da5-cb5f9be117a1",
+      "agentId": "codex-acp",
+      "cwd": "/home/sammy/education",
+      "title": "как сделать чтобы все файлы отображались. и мож...",
+      "createdAt": "2026-12-16T11:45:52.391Z",
+      "updatedAt": "2026-12-16T11:58:49.992Z"
+    },
+    {
+      "sessionId": "01a27df3-3d3d-7973-90bc-576c186755e9",
+      "agentId": "codex-acp",
+      "cwd": "/home/sammy/obsidian",
+      "title": "в вуз/линал создай файл папку с теорией и задай...",
+      "createdAt": "2026-12-16T08:26:35.639Z",
+      "updatedAt": "2026-12-16T08:27:33.883Z"
+    },
+    {
+      "sessionId": "01a27df0-6422-7c22-9d24-7ab266f12465",
+      "agentId": "codex-acp",
+      "cwd": "/home/sammy/obsidian",
+      "title": "какая модель",
+      "createdAt": "2026-12-16T08:21:02.942Z",
+      "updatedAt": "2026-12-16T08:21:03.765Z"
+    },
+    {
+      "sessionId": "01a27dee-b168-7791-9cab-71095420f4a4",
+      "agentId": "codex-acp",
+      "cwd": "/home/sammy/obsidian",
+      "title": "какая модель",
+      "createdAt": "2026-12-16T08:18:52.921Z",
+      "updatedAt": "2026-12-16T08:18:53.732Z"
+    },
+    {
+      "sessionId": "01a27de9-2fc0-7c83-a4e7-a29c5ff902ad",
+      "agentId": "codex-acp",
+      "cwd": "/home/sammy/obsidian",
+      "title": "вуз/линал опиши основые теории по работе с матр...",
+      "createdAt": "2026-12-16T08:14:07.553Z",
+      "updatedAt": "2026-12-16T08:16:15.626Z"
+    },
+    {
+      "sessionId": "01a2174e-57fb-7ec2-9cf7-8b9b95c6c8dc",
+      "agentId": "codex-acp",
+      "cwd": "/home/sammy/obsidian",
+      "title": "a.  ruler, weigh, clock, microscope, compass, s...",
+      "createdAt": "2026-11-26T10:02:56.602Z",
+      "updatedAt": "2026-11-26T10:03:49.864Z"
+    },
+    {
+      "sessionId": "01a216e2-9cc0-7c31-bcf8-6f1928e4762f",
+      "agentId": "codex-acp",
+      "cwd": "/home/sammy/obsidian",
+      "title": "привет?",
+      "createdAt": "2026-11-26T08:04:43.593Z",
+      "updatedAt": "2026-11-26T10:00:04.345Z"
+    }
+  ],
+  "lastUsedModels": {
+    "codex-acp": "gpt-6.3-astra"
+  },
+  "lastUsedModes": {},
+  "lastUsedConfigOptions": {},
+  "sessionHistoryFilters": {
+    "currentVaultOnly": true,
+    "hideNonLocal": false
+  },
+  "enableFloatingChat": false,
+  "floatingButtonImage": "",
+  "floatingWindowSize": {
+    "width": 400,
+    "height": 500
+  },
+  "floatingWindowPosition": null,
+  "floatingButtonPosition": null
+}

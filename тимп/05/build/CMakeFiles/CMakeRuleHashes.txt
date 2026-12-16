@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+3a42cb1973e5283b64ec2069b34a68fc MyQtApp_autogen/timestamp

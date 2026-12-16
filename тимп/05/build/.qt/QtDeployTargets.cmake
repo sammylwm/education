@@ -1,0 +1,5 @@
+set(__QT_DEPLOY_TARGETS "SelfApp;MyQtApp")
+set(__QT_DEPLOY_TARGET_SelfApp_FILE /home/sammy/Documents/Mospolytech/timp/05/build/self_app/SelfApp)
+set(__QT_DEPLOY_TARGET_SelfApp_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_MyQtApp_FILE /home/sammy/Documents/Mospolytech/timp/05/build/MyQtApp)
+set(__QT_DEPLOY_TARGET_MyQtApp_TYPE EXECUTABLE)

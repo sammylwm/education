@@ -1,0 +1,3 @@
+/home/sammy/Documents/Mospolytech/timp/03/01/build/CMakeFiles/MyQtApp.dir
+/home/sammy/Documents/Mospolytech/timp/03/01/build/CMakeFiles/edit_cache.dir
+/home/sammy/Documents/Mospolytech/timp/03/01/build/CMakeFiles/rebuild_cache.dir

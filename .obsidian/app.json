@@ -1,0 +1,10 @@
+{
+  "spellcheck": false,
+  "promptDelete": false,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "Входящие",
+  "attachmentFolderPath": "photos",
+  "readableLineLength": false,
+  "trashOption": "local",
+  "showUnsupportedFiles": true
+}

@@ -1,0 +1,75 @@
+{
+  "savedViews": [],
+  "cameras": {},
+  "inkSizes": {
+    "pen": 1,
+    "highlighter": 1
+  },
+  "inkColors": {
+    "pen": "#f4f4f2",
+    "highlighter": "#ffd60a"
+  },
+  "penPalette": {
+    "0": "#2f6de0",
+    "1": "#000000",
+    "2": "#5f6673",
+    "3": "#f4f4f2",
+    "4": "#cf3040",
+    "5": "#de6b12",
+    "6": "#12873d",
+    "7": "#7a4bbd"
+  },
+  "highlighterPalette": {
+    "0": "#ffd60a",
+    "1": "#a9e34b",
+    "2": "#ff6b9d",
+    "3": "#3bc9db",
+    "4": "#ffa94d"
+  },
+  "pressureSensitivity": true,
+  "pressureChoice": true,
+  "inkSmoothing": true,
+  "inkAdaptsToTheme": false,
+  "inkReadableOnScreen": false,
+  "inkReadableInExports": true,
+  "autoSvgCopy": false,
+  "inkPdfColorMode": "darken",
+  "pageOwners": {
+    "db25ea51-db58-49bd-aff5-d0a60c492885": "линал/практика 8/работа.md"
+  },
+  "partDoneFollows": {},
+  "eraserRadiusPx": 14,
+  "mouseInk": true,
+  "strokePrediction": true,
+  "booxMode": false,
+  "einkHintOffered": false,
+  "scribbleHintOffered": false,
+  "paperStyle": "grid",
+  "pageGuides": false,
+  "extendCanvasWhileScrolling": true,
+  "hideStatusBarOnInkedNotes": false,
+  "penTools": "auto",
+  "noteZoomControls": "auto",
+  "barsRestore": null,
+  "eraserMode": "stroke",
+  "penReticle": true,
+  "shapeSnap": true,
+  "scribbleErase": false,
+  "autoAttach": false,
+  "devDiagnostics": false,
+  "slidesInk": true,
+  "colorSizeCommands": true,
+  "penPresets": [],
+  "toolbarCorner": "top-right",
+  "stripFoldOrder": [
+    "handwriting:pen-only-toggle",
+    "editor:redo",
+    "handwriting:inline-tool-pan",
+    "handwriting:pen-ink-toggle",
+    "handwriting:paste-ink",
+    "handwriting:copy-selected-ink",
+    "handwriting:inline-tool-space"
+  ],
+  "inkFolder": ".handwriting",
+  "lastSeenVersion": "1.5.5"
+}

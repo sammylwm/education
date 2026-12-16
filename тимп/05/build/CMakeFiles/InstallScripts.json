@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/sammy/Documents/Mospolytech/timp/05/build/cmake_install.cmake",
+		"/home/sammy/Documents/Mospolytech/timp/05/build/self_app/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
